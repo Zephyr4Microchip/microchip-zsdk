@@ -1,0 +1,31 @@
+# Copyright (c) 2026 Microchip Technology Inc.
+# SPDX-License-Identifier: Apache-2.0
+
+sample:
+  name: SDHC Disk IOCTL App
+  description: Demonstrates disk IOCTL operations for SD cards
+tests:
+  sample.boards.microchip.sdhc.disk_ioctl:
+    build_only: true
+    tags:
+      - sdhc
+      - drivers
+    depends_on: sdhc
+    filter: dt_chosen_enabled("zephyr,sdhc")
+    integration_platforms:
+      - pic32ck_sg01_cult
+      - pic32ck_gc01_cult
+      - sam_e54_xpro
+  sample.boards.microchip.sdhc.disk_ioctl.spi:
+    build_only: true
+    tags:
+      - sdhc
+      - spi
+      - drivers
+    depends_on: sdhc
+    filter: dt_chosen_enabled("zephyr,sdhc-spi-slot")
+    integration_platforms:
+      - pic32ck_sg01_cult
+      - pic32ck_gc01_cult
+    extra_args:
+      - DTC_OVERLAY_FILE="boards/${BOARD}_spi.overlay"
