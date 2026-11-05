@@ -1,0 +1,9 @@
+tests:
+  drivers.dma.scatter_gather:
+    depends_on: dma
+    tags:
+      - drivers
+      - dma
+    platform_allow:
+      - pic32cz_ca80_cult
+    filter: dt_nodelabel_enabled("tst_dma0")

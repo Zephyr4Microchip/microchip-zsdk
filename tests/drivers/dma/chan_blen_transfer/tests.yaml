@@ -1,0 +1,20 @@
+tests:
+  drivers.dma.chan_blen_transfer:
+    min_ram: 16
+    depends_on:
+      - dma
+    tags:
+      - dma
+    filter: dt_nodelabel_enabled("tst_dma0")
+  drivers.dma.chan_blen_transfer.low_footprint:
+    tags:
+      - dma
+    min_ram: 12
+    depends_on:
+      - dma
+    filter: dt_nodelabel_enabled("tst_dma0")
+    platform_allow:
+      - sam_e54_xpro
+      - pic32cm_jh01_cpro
+      - pic32cm_pl10_cnano
+      - pic32cm_gc00_cpro

@@ -1,0 +1,22 @@
+common:
+  tags:
+    - adc
+    - drivers
+  depends_on: adc
+  filter: dt_alias_exists("adc")
+
+tests:
+  drivers.adc.error_cases:
+    platform_allow:
+      - pic32cx_sg41_cult
+      - sam_e54_xpro
+      - pic32cm_jh01_cpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
+  drivers.adc_error_cases:
+    platform_allow:
+      - pic32cx_sg41_cult
+      - sam_e54_xpro
+      - pic32cm_jh01_cpro
+      - pic32cx_sg61_cult
+      - pic32ck_gc01_cult

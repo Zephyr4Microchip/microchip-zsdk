@@ -1,0 +1,14 @@
+common:
+  tags:
+    - drivers
+    - gpio
+    - userspace
+  depends_on: gpio
+  harness: ztest
+  harness_config:
+    fixture: gpio_loopback
+
+tests:
+  drivers.gpio.2pin:
+    min_flash: 34
+    filter: dt_compat_enabled("test-gpio-basic-api") and not dt_compat_enabled("arduino-header-r3")

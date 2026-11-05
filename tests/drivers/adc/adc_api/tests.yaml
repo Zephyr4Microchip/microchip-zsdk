@@ -1,0 +1,11 @@
+common:
+  tags:
+    - adc
+    - drivers
+    - userspace
+  depends_on: adc
+  filter: dt_node_has_prop("/zephyr,user","io-channels")
+  min_flash: 40
+
+tests:
+  drivers.adc: {}

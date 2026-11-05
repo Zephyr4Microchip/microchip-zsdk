@@ -1,0 +1,10 @@
+common:
+  depends_on: dac
+  min_ram: 16
+  tags:
+    - dac
+    - drivers
+    - userspace
+tests:
+  drivers.dac.api:
+    filter: dt_node_has_prop("/zephyr,user", "io-channels")

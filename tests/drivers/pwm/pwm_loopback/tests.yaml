@@ -1,0 +1,13 @@
+common:
+  tags:
+    - pwm
+    - drivers
+    - userspace
+  depends_on: pwm
+  filter: dt_compat_enabled("test-pwm-loopback")
+  harness: ztest
+  harness_config:
+    fixture: pwm_loopback
+
+tests:
+  drivers.pwm.loopback: {}

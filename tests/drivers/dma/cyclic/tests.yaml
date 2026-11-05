@@ -1,0 +1,10 @@
+tests:
+  drivers.dma.cyclic:
+    depends_on: dma
+    tags:
+      - drivers
+      - dma
+    platform_allow:
+      - pic32cz_ca80_cult
+      - sam_e54_xpro
+    filter: dt_nodelabel_enabled("tst_dma0")

@@ -1,0 +1,24 @@
+common:
+  tags:
+    - drivers
+    - flash
+    - memc
+tests:
+  drivers.flash.interface_test.default:
+    timeout: 600
+    platform_allow:
+      - pic32cm_jh01_cpro
+      - pic32cm_sg00_cpro
+      - pic32cx_sg41_cult
+      - pic32cx_sg61_cult
+      - sam_e54_xpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
+      - pic32ck_sg01_cult
+      - pic32ck_gc01_cult
+  drivers.flash.interface_test.build_only:
+    harness: ztest
+    build_only: true
+    filter: CONFIG_FLASH_HAS_DRIVER_ENABLED and
+            (dt_label_with_parent_compat_enabled("slot1_partition", "fixed-partitions") or
+             dt_label_compat_enabled("slot1_partition", "zephyr,mapped-partition"))

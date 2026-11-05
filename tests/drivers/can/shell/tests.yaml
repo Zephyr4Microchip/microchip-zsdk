@@ -1,0 +1,6 @@
+tests:
+  drivers.can.shell:
+    tags:
+      - drivers
+      - can
+      - shell

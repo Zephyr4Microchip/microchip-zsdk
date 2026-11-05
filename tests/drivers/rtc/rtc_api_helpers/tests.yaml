@@ -1,0 +1,9 @@
+tests:
+  drivers.rtc.rtc_api_helpers:
+    tags:
+      - drivers
+      - rtc
+      - api
+      - helpers
+    filter: not dt_compat_enabled("zephyr,rtc-counter")
+    depends_on: rtc

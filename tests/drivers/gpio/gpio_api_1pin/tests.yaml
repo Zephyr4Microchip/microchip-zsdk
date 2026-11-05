@@ -1,0 +1,11 @@
+common:
+  tags:
+    - drivers
+    - gpio
+  depends_on: gpio
+  min_flash: 48
+tests:
+  drivers.gpio.1pin:
+    filter: >
+      dt_enabled_alias_with_parent_compat("led0", "gpio-leds")
+      and not dt_compat_enabled("test-gpio-external-pulldown")

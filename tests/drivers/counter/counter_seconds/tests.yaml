@@ -1,0 +1,9 @@
+tests:
+  drivers.counter.mchp.rtc:
+    tags:
+      - drivers
+      - counter
+    platform_allow:
+      - pic32cx_sg61_cult
+      - sam_e54_xpro
+      - pic32cx_sg41_cult

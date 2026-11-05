@@ -1,0 +1,27 @@
+common:
+  tags:
+    - drivers
+    - flash
+tests:
+  drivers.flash.common.default:
+    filter: ((CONFIG_FLASH_HAS_DRIVER_ENABLED and not CONFIG_TRUSTED_EXECUTION_NONSECURE)
+      and (dt_label_with_parent_compat_enabled("storage_partition", "fixed-partitions")
+      or dt_label_compat_enabled("storage_partition", "zephyr,mapped-partition")
+      or dt_label_with_parent_compat_enabled("storage_partition", "nordic,owned-partitions")))
+    integration_platforms:
+      - pic32cz_ca80_cult
+  drivers.flash.common.pic32cm_sg_gc:
+    filter: CONFIG_FLASH_HAS_DRIVER_ENABLED
+    platform_allow:
+      - pic32cm_sg00_cpro
+  drivers.flash.common.pic32ck:
+    filter: CONFIG_FLASH_HAS_DRIVER_ENABLED
+    platform_allow:
+      - pic32ck_sg01_cult
+      - pic32ck_gc01_cult
+  drivers.flash.common.test_storage_partition:
+    filter: CONFIG_FLASH_HAS_DRIVER_ENABLED
+      and (dt_label_with_parent_compat_enabled("storage_partition", "fixed-partitions")
+           or dt_label_compat_enabled("storage_partition", "zephyr,mapped-partition"))
+    extra_args:
+      - CONFIG_TEST_FORCE_STORAGE_PARTITION=y
