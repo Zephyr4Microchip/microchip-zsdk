@@ -25,6 +25,7 @@ tests:
       - pic32ck_sg01_cult
       - pic32cz_ca80_cult
       - pic32cz_ca90_cult
+      - pic32cm_jh01_cpro
   drivers.spi.mchp_spi_dma.loopback:
     extra_args:
       - EXTRA_CONF_FILE="overlay-mchp-spi-dma.conf"
@@ -34,3 +35,4 @@ tests:
       - pic32cm_gc00_cpro
       - pic32cz_ca80_cult
       - pic32cz_ca90_cult
+      - pic32cm_jh01_cpro
