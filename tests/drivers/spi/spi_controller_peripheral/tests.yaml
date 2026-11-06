@@ -14,6 +14,8 @@ tests:
     extra_args: EXTRA_DTC_OVERLAY_FILE="250khz.overlay"
     platform_allow:
       - sam_e54_xpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
 
   drivers.spi.spi_mode1:
     extra_configs:
@@ -21,6 +23,8 @@ tests:
     extra_args: EXTRA_DTC_OVERLAY_FILE="500khz.overlay"
     platform_allow:
       - sam_e54_xpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
 
   drivers.spi.spi_mode2:
     extra_configs:
@@ -28,6 +32,8 @@ tests:
     extra_args: EXTRA_DTC_OVERLAY_FILE="1mhz.overlay"
     platform_allow:
       - sam_e54_xpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
 
   drivers.spi.spi_mode3:
     extra_configs:
@@ -35,6 +41,8 @@ tests:
     extra_args: EXTRA_DTC_OVERLAY_FILE="2mhz.overlay"
     platform_allow:
       - sam_e54_xpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
 
   drivers.spi.spi_1M333333Hz:
     extra_configs:
@@ -42,6 +50,7 @@ tests:
     extra_args: EXTRA_DTC_OVERLAY_FILE="1m333333hz.overlay"
     platform_allow:
       - sam_e54_xpro
+      - pic32cz_ca80_cult
 
   drivers.spi.spi_2M666666Hz:
     extra_configs:
@@ -49,6 +58,8 @@ tests:
     extra_args: EXTRA_DTC_OVERLAY_FILE="2m666666hz.overlay"
     platform_allow:
       - sam_e54_xpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
 
   drivers.spi.spi_4MHz:
     extra_configs:
@@ -56,6 +67,8 @@ tests:
     extra_args: EXTRA_DTC_OVERLAY_FILE="4mhz.overlay"
     platform_allow:
       - sam_e54_xpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
 
   drivers.spi.spi_8MHz:
     extra_configs:
@@ -63,3 +76,5 @@ tests:
     extra_args: EXTRA_DTC_OVERLAY_FILE="8mhz.overlay"
     platform_allow:
       - sam_e54_xpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
