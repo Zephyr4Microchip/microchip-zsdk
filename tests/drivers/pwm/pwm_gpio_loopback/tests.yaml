@@ -38,6 +38,7 @@ tests:
     platform_allow:
       - sam_e54_xpro
       - pic32cx_sg41_cult
+      - pic32cx_sg61_cult
     extra_args:
       - FILE_SUFFIX=tc4
 
