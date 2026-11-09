@@ -75,6 +75,7 @@ tests:
   drivers.pwm.gpio_loopback_tcc2.mchp:
     platform_allow:
       - pic32cm_jh01_cpro
+      - pic32cx_sg41_cult
     extra_args:
       - FILE_SUFFIX=tcc2
 
