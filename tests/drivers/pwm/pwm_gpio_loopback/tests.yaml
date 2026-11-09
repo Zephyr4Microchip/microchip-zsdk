@@ -37,6 +37,7 @@ tests:
   drivers.pwm.gpio_loopback_tc4.mchp:
     platform_allow:
       - sam_e54_xpro
+      - pic32cx_sg41_cult
     extra_args:
       - FILE_SUFFIX=tc4
 
