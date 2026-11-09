@@ -39,18 +39,21 @@ tests:
       - sam_e54_xpro
       - pic32cx_sg41_cult
       - pic32cx_sg61_cult
+      - pic32cm_jh01_cpro
     extra_args:
       - FILE_SUFFIX=tc4
 
   drivers.pwm.gpio_loopback_tc5.mchp:
     platform_allow:
       - sam_e54_xpro
+      - pic32cm_jh01_cpro
     extra_args:
       - FILE_SUFFIX=tc5
 
   drivers.pwm.gpio_loopback_tc6.mchp:
     platform_allow:
       - sam_e54_xpro
+      - pic32cm_jh01_cpro
     extra_args:
       - FILE_SUFFIX=tc6
 
