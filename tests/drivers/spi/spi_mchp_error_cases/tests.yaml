@@ -1,6 +1,6 @@
 common:
   depends_on: spi
-  tags: drivers spi
+  tags: spi
 tests:
   drivers.spi.spi_mchp_error_cases:
     platform_allow:
