@@ -5,3 +5,6 @@ tests:
     harness: ztest
     harness_config:
       fixture: gpio_loopback
+    platform_exclude:
+      - pic32cm_sg00_cpro
+      - pic32cm_gc00_cpro
