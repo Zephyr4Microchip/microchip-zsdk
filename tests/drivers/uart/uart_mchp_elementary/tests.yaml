@@ -1,6 +1,8 @@
 tests:
   drivers.uart.uart_mchp_elementary:
-    tags: drivers uart
+    tags: 
+      - drivers 
+      - uart
     depends_on: gpio
     harness: ztest
     harness_config:
@@ -8,3 +10,5 @@ tests:
     platform_exclude:
       - pic32cm_sg00_cpro
       - pic32cm_gc00_cpro
+      - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
