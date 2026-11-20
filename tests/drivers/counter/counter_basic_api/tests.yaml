@@ -8,6 +8,7 @@ tests:
     platform_exclude:
       - sam_e54_xpro
       - pic32cx_sg41_cult
+      - pic32cx_sg61_cult
       - pic32cm_jh01_cpro
     timeout: 600
   drivers.counter.basic_api.mchp_tcc_24_16:
@@ -32,7 +33,6 @@ tests:
       - sam_e54_xpro
       - pic32cx_sg41_cult
       - pic32cx_sg61_cult
-      - pic32cm_jh01_cpro
     timeout: 600
     extra_args:
       - FILE_SUFFIX=tc_32
@@ -72,3 +72,13 @@ tests:
     timeout: 600
     extra_args:
       - FILE_SUFFIX=rtc
+  drivers.counter.basic_api.mchp_tc0:
+    tags:
+      - drivers
+      - counter
+    depends_on: counter
+    platform_allow:
+      - pic32cm_jh01_cpro
+    timeout: 600
+    extra_args:
+      - FILE_SUFFIX=tc0
