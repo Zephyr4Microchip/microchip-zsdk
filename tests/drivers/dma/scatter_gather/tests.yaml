@@ -6,4 +6,5 @@ tests:
       - dma
     platform_allow:
       - pic32cz_ca80_cult
+      - pic32cz_ca90_cult
     filter: dt_nodelabel_enabled("tst_dma0")
