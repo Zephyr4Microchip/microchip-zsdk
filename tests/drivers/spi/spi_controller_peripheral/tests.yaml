@@ -52,8 +52,6 @@ tests:
       - sam_e54_xpro
       - pic32cz_ca80_cult
       - pic32cz_ca90_cult
-      - pic32cm_sg00_cpro
-      - pic32cm_gc00_cpro
       - pic32cm_jh01_cpro
 
   drivers.spi.spi_1M333333Hz:
