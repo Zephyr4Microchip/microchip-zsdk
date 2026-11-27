@@ -14,6 +14,7 @@ tests:
       - pic32cm_gc00_cpro
       - pic32cz_ca80_cult
       - pic32cz_ca90_cult
+      - pic32cz_ca91_cult
   drivers.uart.uart_elementary_dual:
     filter: CONFIG_SERIAL_SUPPORT_INTERRUPT
     platform_allow:
@@ -21,6 +22,7 @@ tests:
       - pic32cm_gc00_cpro
       - pic32cz_ca80_cult
       - pic32cz_ca90_cult
+      - pic32cz_ca91_cult
     extra_args:
       - FILE_SUFFIX="dual_uart"
     extra_configs:

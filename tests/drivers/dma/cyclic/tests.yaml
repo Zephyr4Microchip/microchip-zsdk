@@ -7,5 +7,6 @@ tests:
     platform_allow:
       - pic32cz_ca80_cult
       - pic32cz_ca90_cult
+      - pic32cz_ca91_cult
       - sam_e54_xpro
     filter: dt_nodelabel_enabled("tst_dma0")

@@ -20,6 +20,7 @@ tests:
       - pic32cx_sg61_cult
       - pic32cz_ca80_cult
       - pic32cz_ca90_cult
+      - pic32cz_ca91_cult
       - pic32ck_sg01_cult
   drivers.uart.uart_errors.async:
     filter: CONFIG_SERIAL_SUPPORT_ASYNC
@@ -32,6 +33,7 @@ tests:
       - pic32cm_gc00_cpro
       - pic32cz_ca80_cult
       - pic32cz_ca90_cult
+      - pic32cz_ca91_cult
     extra_args:
       - platform:sam_e54_xpro/atsame54p20a:"EXTRA_CONF_FILE=boards/sam_e54_xpro_async.conf"
       - platform:pic32cm_jh01_cpro/pic32cm5164jh01100:"EXTRA_CONF_FILE=boards/pic32cm_jh01_cpro_async.conf"
@@ -41,6 +43,7 @@ tests:
       - platform:pic32cm_gc00_cpro/pic32cm5112gc00100:"EXTRA_CONF_FILE=boards/pic32cm_gc00_cpro_async.conf"
       - platform:pic32cz_ca80_cult/pic32cz8110ca80208:"EXTRA_CONF_FILE=boards/pic32cz_ca80_cult_async.conf"
       - platform:pic32cz_ca90_cult/pic32cz8110ca90208:"EXTRA_CONF_FILE=boards/pic32cz_ca90_cult_async.conf"
+      - platform:pic32cz_ca91_cult/pic32cz4010ca91208:"EXTRA_CONF_FILE=boards/pic32cz_ca91_cult_async.conf"
     extra_configs:
       - CONFIG_UART_ASYNC_API=y
       - CONFIG_UART_INTERRUPT_DRIVEN=n

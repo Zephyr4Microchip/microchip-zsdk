@@ -15,3 +15,4 @@ tests:
       - pic32ck_sg01_cult
       - pic32ck_gc01_cult
       - pic32cm_gc00_cpro
+      - pic32cz_ca91_cult
