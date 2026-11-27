@@ -8,6 +8,7 @@ tests:
       - sam_e54_xpro
       - sam_e54_cult
       - pic32cm_jh01_cpro
+      - pic32cm_jh01_cnano
       - pic32cx_sg41_cult
       - pic32cx_sg61_cult
       - pic32cz_ca80_cult
