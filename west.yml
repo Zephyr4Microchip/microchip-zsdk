@@ -15,7 +15,7 @@ manifest:
       # Zephyr is fetched from the following remote and revision.
       remote: microchip
       repo-path: microchip-zephyr
-      revision: f288e36c8614942a18a9946854322f0e75064640
+      revision: v4.5.0.0-rc2
       import:
         # These modules are imported from west.yml in Zephyr repository.
         name-allowlist:
@@ -38,7 +38,7 @@ manifest:
       # Overrides hal_microchip from Zephyr's west.yml with Microchip's version.
       remote: microchip
       repo-path: microchip-hal
-      revision: 85efcd78a5d77c3d8b514e5bfecefe581cef9c73
+      revision: v4.5.0.0-rc2
       path: modules/hal/microchip
   self:
     path: microchip-zsdk
