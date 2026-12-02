@@ -144,6 +144,13 @@ For detailed board documentation, refer to the
 
 - With the D-cache enabled on PIC32CZ CA, the DMA G3 driver supports a single block per transfer.
   A configuration with more than one block returns `-ENOTSUP`.
+- The DMA scatter-gather test (`tests/drivers/dma/scatter_gather`) fails on the
+  `pic32cz_ca80_cult` board.
+- With the MPLAB XC-DSC toolchain, builds that enable `CONFIG_SHELL` fail:
+  - Files that include `net_buf.h`, which the shell backend uses, do not compile.
+  - The default kernel shell commands (`CONFIG_KERNEL_SHELL`) do not link.
+
+  `CONFIG_SHELL` is not enabled by default, so default builds are not affected.
 
 ## How to Get the Code
 
